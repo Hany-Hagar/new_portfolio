@@ -36,8 +36,8 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
-
   flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
 
 
 flutter:
@@ -72,3 +72,15 @@ flutter:
           weight: 500
         - asset: assets/fonts/Inter/static/Inter_18pt-SemiBold.ttf
           weight: 600
+
+flutter_launcher_icons:
+  image_path: "assets/logo.webp"
+  web:
+    generate: true
+    image_path: "assets/images/logo.webp"
+    background_color: "#0d1014"
+    theme_color: "#0d1014"
+  windows:
+    generate: true
+    image_path: "assets/images/logo.webp"
+    icon_size: 256

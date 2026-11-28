@@ -2,13 +2,12 @@ import 'package:flutter/material.dart';
 
 import '../../data/models/project_model.dart';
 import '../../../../core/enums/font_type.dart';
+import '../../../../core/utils/url_service.dart';
 import '../../../../core/enums/device_type.dart';
 import '../../../../core/widgets/custom_card.dart';
 import '../../../../core/widgets/custom_text.dart';
 import '../../../../core/widgets/custom_chip.dart';
 import '../../../../core/widgets/custom_text_button.dart';
-import '../../../../core/utils/url_service.dart';
-import '../views/project_view.dart';
 
 class ProjectCard extends StatelessWidget {
   final ProjectModel project;
@@ -20,10 +19,7 @@ class ProjectCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final isRow = project.desktopSpan == 12 && !context.isMobile;
     return CustomCard(
-      onTap: () => Navigator.push(
-        context,
-        MaterialPageRoute(builder: (context) => ProjectView(project: project)),
-      ),
+      onTap: () {},
       body: isRow ? _row() : _Body(isRow: false, project: project),
     );
   }
